@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/oogway-acad/.github/main/logo/hex-shell.svg" width="140" alt="oogway-acad logo: a turtle seen from above, with a gold honeycomb shell"></p>
+
 # oogway-acad
 
 ```text
