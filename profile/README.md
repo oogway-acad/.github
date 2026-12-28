@@ -1,5 +1,19 @@
 # oogway-acad
 
+```text
+ ███    ███    ████  █   █   ███   █   █        ███    ████   ███   ████
+█   █  █   █  █      █   █  █   █   █ █        █   █  █      █   █  █   █
+█   █  █   █  █  ██  █ █ █  █████    █    ███  █████  █      █████  █   █
+█   █  █   █  █   █  ██ ██  █   █    █         █   █  █      █   █  █   █
+ ███    ███    ███   █   █  █   █    █         █   █   ████  █   █  ████
+
+                      _____     ____
+                    /      \  |  o |
+                   |        |/ ___\|      slow and steady,
+                   |_________/            one unit at a time
+                   |_|_| |_|_|
+```
+
 Course notes for university computing classes, one repository per course. Each course has study notes written for the class, a separate answer key, a teacher guide, one-page concept cards for the teacher, and interactive pages that open in a browser and work offline.
 
 ## Courses
